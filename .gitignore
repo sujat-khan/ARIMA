@@ -1,2 +1,26 @@
-
+# Project-specific ignored files
 ARIMA1 copy.ipynb
+
+# Virtual environments
+myvenv/
+venv/
+.venv/
+env/
+
+# Python cache & artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Environment & IDE / OS files
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
